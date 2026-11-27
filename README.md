@@ -1,79 +1,80 @@
 # SQL_Injection
 SQL Injection (SQLi) is a cyberattack in which an attacker inserts malicious SQL code into input fields of an application to manipulate the database and gain unauthorized access to information.  Example: An attacker enters malicious SQL code into a login form to bypass authentication.
 # SQL Injection Detection and Prevention
+# SQL Injection Detection and Prevention Using Python
 
-## 1. Project Overview
+## Project Overview
 
 SQL Injection (SQLi) is a web security vulnerability in which attackers insert malicious SQL statements into input fields to manipulate database queries.
 
-This project is a frontend-based demonstration of SQL Injection detection and prevention. It demonstrates how malicious inputs can be identified and rejected using input validation and secure coding concepts.
+This project demonstrates SQL Injection detection and prevention techniques using Python in Jupyter Notebook.
 
-## 2. Objectives
+It identifies suspicious SQL input patterns and demonstrates how input validation and parameterized queries help protect applications from SQL Injection attacks.
+
+## Objectives
 
 - Understand SQL Injection attacks.
-- Demonstrate SQL injection using a login interface.
-- Identify suspicious input patterns.
-- Implement input validation.
-- Demonstrate secure login validation.
-- Understand SQL Injection prevention techniques.
+- Identify malicious SQL statements.
+- Detect suspicious user inputs.
+- Implement secure input validation.
+- Understand parameterized queries.
+- Demonstrate SQL Injection prevention techniques.
 
-## 3. Technologies Used
+## Technologies Used
 
-- HTML
-- CSS
-- JavaScript
+- Python
+- Jupyter Notebook
+- Regular Expressions
+- SQLite (if implemented)
 
-## 4. Features
+## Features
 
-1. User Login Interface
-2. Vulnerable Login Simulation
-3. SQL Injection Pattern Detection
-4. Malicious Input Detection
-5. Input Validation
-6. Secure Login Simulation
-7. Error Messages and Alerts
-8. User-Friendly Interface
+1. SQL Injection Detection
+2. Malicious Input Identification
+3. Input Validation
+4. SQL Injection Attack Demonstration
+5. Secure Query Demonstration
+6. Prevention Techniques
 
-## 5. Project Structure
+## Project Structure
 
-- index.html – Creates the login interface.
-- style.css – Designs the application.
-- script.js – Implements login validation and SQL injection detection.
-- screenshots/ – Contains project screenshots.
+- SQL_Injection_Detection.ipynb – Main Python implementation.
+- README.md – Project documentation.
+- requirements.txt – Required libraries.
+- screenshots/ – Output screenshots.
 
-## 6. How to Run
+## Installation
 
-1. Download or clone the repository.
-2. Open the project folder.
-3. Open index.html in your browser.
-4. Test the login interface.
-5. Enter normal and suspicious inputs to observe the validation behavior.
+Install Jupyter Notebook:
 
-## 7. SQL Injection Test Example
+```bash
+pip install notebook
+```
 
-Example malicious input:
+Install required libraries according to the notebook requirements.
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open Jupyter Notebook.
+3. Open `SQL_Injection_Detection.ipynb`.
+4. Execute all cells in sequence.
+5. Observe the SQL Injection detection and prevention results.
+
+## Example SQL Injection Input
 
 ```sql
 ' OR '1'='1' --
 ```
 
-Expected behavior:
-
-The application identifies the suspicious input and displays a warning message.
-
-## 8. Prevention Techniques Demonstrated
+## Prevention Techniques
 
 - Input validation.
-- Detection of suspicious SQL patterns.
-- Rejection of invalid input.
-- Secure coding concepts.
+- Parameterized queries.
+- Prepared statements.
+- Secure database operations.
 
-## 9. Expected Results
+## Conclusion
 
-The application demonstrates how suspicious inputs can be identified and rejected through frontend validation.
+This project demonstrates SQL Injection detection and prevention concepts using Python. It highlights the importance of secure input validation and parameterized queries in protecting applications against SQL Injection attacks.
 
-## 10. Conclusion
-
-This project provides a basic understanding of SQL Injection attacks and demonstrates frontend input validation techniques.
-
-**Note:** This is a frontend-only educational simulation. Actual SQL Injection prevention requires server-side validation and parameterized database queries.
