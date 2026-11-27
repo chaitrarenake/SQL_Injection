@@ -1,0 +1,19 @@
+## 4. Project Workflow
+
+The SQL Injection Detection and Prevention System follows these steps:
+
+1. **User Login:** The user opens the login page and enters a username and password.
+
+2. **Input Collection:** The application collects the username and password.
+
+3. **Input Validation:** The system checks whether the entered inputs are valid.
+
+4. **SQL Injection Detection:** The system checks for suspicious SQL patterns in the user input.
+
+5. **Secure Authentication:** The application verifies the entered login credentials.
+
+6. **Parameterized Queries:** Secure SQL queries are used to prevent malicious input from changing the query structure.
+
+7. **Result Display:** The system displays a login success message or an error message.
+
+8. **Security Protection:** The application helps prevent unauthorized access.
